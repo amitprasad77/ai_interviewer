@@ -1,0 +1,21 @@
+# LLM & LangChain
+langchain-core
+langchain-groq
+groq
+
+# ElevenLabs TTS
+elevenlabs
+
+# Audio
+sounddevice
+soundfile
+pyaudio
+
+# PDF Processing
+pypdf
+
+# Environment
+python-dotenv
+
+# Data Validation
+pydantic
